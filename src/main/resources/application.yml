@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+external:
+  artists:
+    url: https://bands-api.vercel.app/api/bands
+
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+  cache:
+    type: redis
+    redis:
+      time-to-live: 10m
