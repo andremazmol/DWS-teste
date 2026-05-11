@@ -1,7 +1,7 @@
 package com.teste_dws.dws.mapper;
 
-import com.teste_dws.dws.DTO.ArtistResponseDTO;
 import com.teste_dws.dws.DTO.ArtistListedResponseDTO;
+import com.teste_dws.dws.DTO.ArtistResponseDTO;
 import com.teste_dws.dws.Entity.Artist;
 import org.springframework.stereotype.Component;
 
